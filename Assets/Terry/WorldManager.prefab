@@ -1,0 +1,482 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4788469553095211627
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4535860593819988017}
+  - component: {fileID: 8592486166687598602}
+  m_Layer: 0
+  m_Name: WorldManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4535860593819988017
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4788469553095211627}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 200, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8592486166687598602
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4788469553095211627}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7945133befcfb347944b470ae878dde, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChunkManager
+  player: {fileID: 0}
+  terrainTag: Terry Terrain
+  playerPosition: {x: 300, y: 200, z: 300}
+  terrainSettings:
+    terrainSize: 1000
+    terrainHeight: 500
+    terrainResolution: 1025
+    heightConstraint: 0.3
+    randomSeed: 0
+    offset: {x: 0, y: 0}
+    layers:
+      baseShape:
+        enable: 1
+        scale1: 0.005
+        scale2: 0.005
+        weight: 0.4
+      hills:
+        enable: 1
+        scale1: 0.002
+        scale2: 0.002
+        weight: 1.8
+      details:
+        enable: 1
+        scale1: 0.03
+        scale2: 0.07
+        useDynamicWeight: 0
+        weight: 0.05
+        spiraledDetails: 0
+      ridges:
+        enable: 0
+        primaryRidges:
+          scale: 0.015
+          sharpness: 2
+          dominance: 0.7
+        secondaryRidges:
+          scale: 0.03
+          sharpness: 1.5
+          dominance: 0.3
+        minHeight: 0.1
+        peakHeight: 0.3
+        ridgeIntensity: 0.6
+        diversityScale: 0.01
+      dunes:
+        enable: 0
+        width: 0.01
+        length: 0.0005
+        duneRidgeSharpness: 5
+    suppressionMode: 2
+    suppressionThreshold: 0.2
+    suppressionStrength: 2
+    thermalErosion:
+      useThermalErosion: 0
+      thermalErosionMode: 0
+      erosionIterations: 40
+      reposeThreshold: 0.001
+      erosionStrength: 0.3
+    hydraulicErosion:
+      useHydraulicErosion: 0
+      erosionIterations: 250000
+      maxLifetime: 30
+      inertia: 0.3
+      depositSpeed: 0.3
+      erodeSpeed: 0.3
+    texturingSettings:
+      snowMinHeightMin: 0.3
+      snowMinHeightMax: 0.4
+      snowMaxHeightMin: 0.45
+      snowMaxHeightMax: 0.45
+      rockMinSlope: 7.5
+      rockMaxSlope: 20
+      sandMinHeight: 0
+      sandMaxHeight: 0.21
+    treesSettings:
+      enableTrees: 1
+      density: 0.6
+      prototypeCount: 4
+      conditions:
+        slopeThreshold: 30
+        minHeight: 0.21
+        maxHeight: 0.3
+    grassSettings:
+      enableGrass: 1
+      grassLayer1:
+        enable: 1
+        useDynamicDensity: 0
+        densityMin: 30
+        densityMax: 60
+        conditions:
+          slopeThreshold: 10
+          minHeight: 0.2
+          maxHeight: 0.25
+      grassLayer2:
+        enable: 1
+        useDynamicDensity: 0
+        densityMin: 20
+        densityMax: 60
+        conditions:
+          slopeThreshold: 10
+          minHeight: 0
+          maxHeight: 0.18
+      grassLayer3:
+        enable: 1
+        useDynamicDensity: 1
+        densityMin: 0
+        densityMax: 50
+        conditions:
+          slopeThreshold: 5
+          minHeight: 0.21
+          maxHeight: 0.25
+    housesSettings:
+      addHouses: 0
+      housePrefabs:
+      - {fileID: 919132149155446097, guid: f3b57d960f6ae7d47bc357115514224d, type: 3}
+      housesRadii: 2d000000i
+      carvingStrength: 0.6
+      placementConditions:
+        flatnessDetectionStrictness: 5
+        minimumFlatness: 0.9
+        minHeight: 0.22
+        maxHeight: 0.25
+        minDistance: 120
+        maxDistance: 140
+        density: 0.1
+      textureIndex: 3
+      blendHouseTexture: 1
+    roadsSettings:
+      addRoads: 0
+      density: 0.1
+      minHeight: 0.21
+      maxHeight: 0.25
+      smoothingPasses: 3
+      carvingRadius: 4
+      carvingStrength: 0.0015
+      textureIndex: 1
+    clustersSettings:
+      addClusters: 0
+      clusterObjects:
+      - {fileID: 919132149155446097, guid: ac2ca2c3380694946acbc5e9d9b1c874, type: 3}
+      - {fileID: 919132149155446097, guid: 4b9735e0e08f17f439454e86d7f50c6e, type: 3}
+      - {fileID: 919132149155446097, guid: 9162868fb7672ba40bd2c304523fc688, type: 3}
+      - {fileID: 1693808641977448028, guid: a9d6e8e8dfccabd4f8963670446b06fb, type: 3}
+      - {fileID: 2869995077180845447, guid: 53b009f2df3ecda4aba46c6770fc4c9d, type: 3}
+      - {fileID: 3675681319638856709, guid: 4cfb1f4f15d8b6349a035cfead51e420, type: 3}
+      minClusterRadius: 10
+      maxClusterRadius: 30
+      minObjectCount: 3
+      maxObjectCount: 10
+      clusterObjectsRadii: 10
+      placementConditions:
+        minHeight: 0.2
+        maxHeight: 0.3
+        minDistance: 50
+        maxDistance: 80
+        density: 0.0001
+    fogSettings:
+      addFog: 0
+      plains: 0
+      tundra: 0
+      forest: 0
+      desert: 0
+      fogPrefabs:
+      - {fileID: 9187267842791932582, guid: e78f246688a1eaf4b9dfcb39b3423d4a, type: 3}
+      fogMode: 0
+      placementConditions:
+        minHeight: 0.205
+        maxHeight: 0.3
+        minDistance: 100
+        density: 0.3
+    useBiomes: 0
+    borderSharpness: 10
+    diversityScale: 0.0002
+    tundra:
+      enable: 1
+      layers:
+        baseShape:
+          enable: 1
+          scale1: 0.004
+          scale2: 0.004
+          weight: 0.5
+        hills:
+          enable: 1
+          scale1: 0.003
+          scale2: 0.003
+          weight: 1
+        details:
+          enable: 0
+          scale1: 0.08
+          scale2: 0.08
+          useDynamicWeight: 0
+          weight: 0.05
+          spiraledDetails: 0
+        ridges:
+          enable: 1
+          primaryRidges:
+            scale: 0.015
+            sharpness: 2
+            dominance: 0.7
+          secondaryRidges:
+            scale: 0.03
+            sharpness: 1.5
+            dominance: 0.3
+          minHeight: 0.05
+          peakHeight: 0.3
+          ridgeIntensity: 0.6
+          diversityScale: 0.01
+        dunes:
+          enable: 0
+          width: 0
+          length: 0
+          duneRidgeSharpness: 0
+      texturingSettings:
+        snowMinHeightMin: 0
+        snowMinHeightMax: 0.25
+        snowMaxHeightMin: 0.35
+        snowMaxHeightMax: 0.35
+        rockMinSlope: 25
+        rockMaxSlope: 40
+        sandMinHeight: 0
+        sandMaxHeight: 0
+      treesSettings:
+        enableTrees: 0
+        density: 0.4
+        prototypeCount: 2
+        conditions:
+          slopeThreshold: 20
+          minHeight: 0.21
+          maxHeight: 0.5
+      grassSettings:
+        enableGrass: 1
+        grassLayer1:
+          enable: 1
+          useDynamicDensity: 1
+          densityMin: 0
+          densityMax: 30
+          conditions:
+            slopeThreshold: 15
+            minHeight: 0.2
+            maxHeight: 0.23
+        grassLayer2:
+          enable: 1
+          useDynamicDensity: 0
+          densityMin: 10
+          densityMax: 50
+          conditions:
+            slopeThreshold: 15
+            minHeight: 0
+            maxHeight: 0.18
+        grassLayer3:
+          enable: 1
+          useDynamicDensity: 0
+          densityMin: 20
+          densityMax: 40
+          conditions:
+            slopeThreshold: 20
+            minHeight: 0.22
+            maxHeight: 0.24
+    forest:
+      enable: 1
+      layers:
+        baseShape:
+          enable: 1
+          scale1: 0.005
+          scale2: 0.005
+          weight: 0.7
+        hills:
+          enable: 1
+          scale1: 0.002
+          scale2: 0.002
+          weight: 1
+        details:
+          enable: 1
+          scale1: 0.08
+          scale2: 0.08
+          useDynamicWeight: 1
+          weight: 1
+          spiraledDetails: 0
+        ridges:
+          enable: 0
+          primaryRidges:
+            scale: 0.2
+            sharpness: 1.5
+            dominance: 0.7
+          secondaryRidges:
+            scale: 0.4
+            sharpness: 1
+            dominance: 0.3
+          minHeight: 0.1
+          peakHeight: 0.4
+          ridgeIntensity: 0.4
+          diversityScale: 0.03
+        dunes:
+          enable: 0
+          width: 0
+          length: 0
+          duneRidgeSharpness: 0
+      texturingSettings:
+        snowMinHeightMin: 0.25
+        snowMinHeightMax: 0.35
+        snowMaxHeightMin: 0.45
+        snowMaxHeightMax: 0.45
+        rockMinSlope: 15
+        rockMaxSlope: 25
+        sandMinHeight: 0
+        sandMaxHeight: 0.21
+      treesSettings:
+        enableTrees: 1
+        density: 0.85
+        prototypeCount: 2
+        conditions:
+          slopeThreshold: 40
+          minHeight: 0.21
+          maxHeight: 1
+      grassSettings:
+        enableGrass: 1
+        grassLayer1:
+          enable: 1
+          useDynamicDensity: 1
+          densityMin: 20
+          densityMax: 60
+          conditions:
+            slopeThreshold: 10
+            minHeight: 0.2
+            maxHeight: 0.5
+        grassLayer2:
+          enable: 1
+          useDynamicDensity: 0
+          densityMin: 20
+          densityMax: 40
+          conditions:
+            slopeThreshold: 10
+            minHeight: 0
+            maxHeight: 0.18
+        grassLayer3:
+          enable: 1
+          useDynamicDensity: 1
+          densityMin: 0
+          densityMax: 30
+          conditions:
+            slopeThreshold: 20
+            minHeight: 0.22
+            maxHeight: 0.25
+    desert:
+      enable: 1
+      layers:
+        baseShape:
+          enable: 1
+          scale1: 0.004
+          scale2: 0.004
+          weight: 0.8
+        hills:
+          enable: 0
+          scale1: 0
+          scale2: 0
+          weight: 0
+        details:
+          enable: 1
+          scale1: 0.01
+          scale2: 0.05
+          useDynamicWeight: 0
+          weight: 0.04
+          spiraledDetails: 0
+        ridges:
+          enable: 0
+          primaryRidges:
+            scale: 0
+            sharpness: 0
+            dominance: 0
+          secondaryRidges:
+            scale: 0
+            sharpness: 0
+            dominance: 0
+          minHeight: 0
+          peakHeight: 0
+          ridgeIntensity: 0
+          diversityScale: 0
+        dunes:
+          enable: 1
+          width: 0.005
+          length: 0.0005
+          duneRidgeSharpness: 3
+      texturingSettings:
+        snowMinHeightMin: 0
+        snowMinHeightMax: 0
+        snowMaxHeightMin: 0
+        snowMaxHeightMax: 0
+        rockMinSlope: 0
+        rockMaxSlope: 0
+        sandMinHeight: 0
+        sandMaxHeight: 1
+      treesSettings:
+        enableTrees: 1
+        density: 0.01
+        prototypeCount: 1
+        conditions:
+          slopeThreshold: 40
+          minHeight: 0.21
+          maxHeight: 1
+      grassSettings:
+        enableGrass: 0
+        grassLayer1:
+          enable: 0
+          useDynamicDensity: 0
+          densityMin: 0
+          densityMax: 10
+          conditions:
+            slopeThreshold: 10
+            minHeight: 0.2
+            maxHeight: 0.23
+        grassLayer2:
+          enable: 0
+          useDynamicDensity: 0
+          densityMin: 0
+          densityMax: 10
+          conditions:
+            slopeThreshold: 10
+            minHeight: 0
+            maxHeight: 0.18
+        grassLayer3:
+          enable: 1
+          useDynamicDensity: 0
+          densityMin: 0
+          densityMax: 5
+          conditions:
+            slopeThreshold: 50
+            minHeight: 0.2
+            maxHeight: 0.4
+  chunkingSettings:
+    useChunkedGeneration: 0
+    chunkPrefab: {fileID: 6708562037951664878, guid: 41c73e1bf3b74ef42bc52d3e2d699d81, type: 3}
+    viewDistance: 1
+    bufferSize: 16
+    maxCachedChunks: 20
+  waterSettings:
+    addWater: 1
+    waterHeight: 0.19
+    waterPrefab: {fileID: 0}

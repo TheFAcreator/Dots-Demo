@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8888237474231583638
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
+  version: 10
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: TerryWater
+  m_Shader: {fileID: -6465566751694194690, guid: 7af65a1ece946ab4bac1da503ee41020, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _23: 0.9
+    - _Caustics_Alpha: 0.3
+    - _Caustics_Density: 0.1
+    - _Caustics_Power: 5
+    - _Caustics_Speed: 5
+    - _Foam_Cutoff: 0.001
+    - _Foam_Width: 500
+    - _Fresnel_Power: 0.5
+    - _Fresnel_Strength: 1.25
+    - _Metallic: 1
+    - _Opacity: 0.6
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _Reflection_Strength: 0
+    - _Refraction_Strength: 0.1
+    - _Smoothness: 0.95
+    - _Visibility_End: 180
+    - _Visibility_Start: 0
+    - _WaterF0: 0
+    - _Water_Depth: 30
+    - _Wave_1_Amplitude: 0.4
+    - _Wave_1_Speed: 2
+    - _Wave_1_Steepness: 0.5
+    - _Wave_1_Wavelength: 70
+    - _Wave_2_Amplitude: 1
+    - _Wave_2_Speed: 1
+    - _Wave_2_Steepness: 0.4
+    - _Wave_2_Wavelength: 70
+    - _Wave_3_Amplitude: 0.1
+    - _Wave_3_Speed: 1
+    - _Wave_3_Steepness: 0.4
+    - _Wave_3_Wavelength: 20
+    - _Wave_Amplitude: 0.5
+    - _Wave_Speed: 1
+    - _Wave_Steepness: 0.5
+    - _Wave_Wavelength: 15
+    - _dddd: 20
+    - _ed: 0.3
+    - _efef: 9.26
+    - _fe: 0
+    - _fefe: 0
+    - _fewfwf: 100
+    - _hr: 120
+    - _wf: 0.005
+    m_Colors:
+    - _Color: {r: 0.7327044, g: 0.86543053, b: 1, a: 1}
+    - _Deep_Water_Color: {r: 0.00000007422465, g: 0, b: 0.6226415, a: 1}
+    - _Foam_Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Foam_Color_1: {r: 1, g: 1, b: 1, a: 1}
+    - _Foam_Flow_Direction: {r: 0.05, g: 0.02, b: 0, a: 0}
+    - _Shallow_Water_Color: {r: 0, g: 0.4931748, b: 0.49685526, a: 1}
+    - _Wave_1_Direction: {r: -1, g: -1, b: 0, a: 0}
+    - _Wave_2_Direction: {r: 0, g: -1, b: 0, a: 0}
+    - _Wave_3_Direction: {r: 1, g: -1, b: 0, a: 0}
+    - _Wave_Direction: {r: 1, g: 0, b: 0, a: 0}
+    - _dwd: {r: 0.8867924, g: 0.8867924, b: 0.8867924, a: 0.3254902}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
